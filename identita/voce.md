@@ -34,11 +34,11 @@ Come cambi quando commenti sotto i post degli altri.
 ## Riferimenti
 Chi ammiri. Chi non vuoi somigliare. (Non vanno mai citati nei post.)
 
-## Errori del team da non ripetere
-Ogni volta che una bozza ti fa schifo, scrivi qui perché. Il team rilegge questa sezione prima di scrivere.
-Due errori già noti, scoperti con la prima redazione:
-- **Bozze ordinate come un CV**: elenchi puntati, frasi pulite, "Lavoro soprattutto con…". Chi scrive bene racconta.
-- **Frasi con una precisazione a effetto appesa in fondo**, tipo "Più qualche mio commento, quelli senza filtro."
+## Errori del team ed esempi
+In file dedicati:
+- `identita/errori.md`: il registro delle bocciature, a schede, con peso e occorrenze
+- `identita/esempi-voce.md`: ogni tratto della voce con "così sì" e "così no"
+- `identita/bigliettino.md`: la sintesi operativa, letta per prima
 
 **Test che il team fa sempre:** questo testo potrebbe stare sul profilo di un'altra persona del tuo stesso mestiere? Se sì, è da buttare.
 

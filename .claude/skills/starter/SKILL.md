@@ -54,6 +54,9 @@ Salva i post in `esempi/archivio-post.md` (abbinati ai numeri dell'export) e i c
 ### 7. Voce
 Il caporedattore compila `identita/voce.md` dai post e dai commenti: come apre, come costruisce, tic e firme con le loro regole d'uso, cosa non fa mai, ritmo, temi, voce nei commenti, riferimenti (punto 5 della lista). Mostralo all'autore **sezione per sezione** e correggi con le sue parole. Togli la scritta "DA COMPILARE" solo quando l'autore conferma.
 
+### 7a. Esempi della voce
+Compila `identita/esempi-voce.md` con i "così sì": per 8-10 tratti, 2 frasi vere dell'autore ciascuno, verificate nei suoi post. I "così no" arriveranno dalle bocciature.
+
 ### 7b. Bigliettino
 Dalla voce appena confermata ricava `identita/bigliettino.md`: massimo 15-20 punti in tre sezioni (Mai, Sempre, Prima di consegnare), ordinati per peso. In "Mai" vanno le cose che l'autore detta come non negoziabili. Mostralo e fallo **approvare**: lo scrittore lo legge per primo a ogni bozza. Aggiorna il bigliettino anche dopo il passo 9 (regole) e dopo il post di prova.
 
@@ -80,7 +83,7 @@ Mostra l'assegnazione di `base/modelli.json` (modelli potenti per scrittura e vo
 
 ### 14. Post di prova
 Fai un post vero con `/nuovo-post`, su una storia che l'autore racconta lì per lì (usa le domande dell'`intervistatore`). Chiedi di correggere la bozza come se dovesse pubblicarla.
-- Ogni correzione di stile che l'autore fa a voce ("questo non lo direi mai", "troppo ordinato") diventa subito una riga in `identita/voce.md` → "Errori del team da non ripetere": è già approvata, perché viene da lui.
+- Ogni correzione di stile che l'autore fa a voce ("questo non lo direi mai", "troppo ordinato") diventa subito una scheda in `identita/errori.md` (peso FORTE) e, se serve, un "così no" in `identita/esempi-voce.md`: è già approvata, perché viene da lui.
 - Se vuole pubblicarlo davvero: `APPROVO` e il flusso normale. Altrimenti la bozza resta in `bozze/` con "prova" nel nome.
 
 ### 14b. Banco di prova e profili da seguire

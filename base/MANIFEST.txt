@@ -46,6 +46,7 @@ base/VERSION
 base/formati-team/annuncio.md
 base/gerarchia.md
 base/modelli.json
+base/pesi.md
 base/principi.md
 base/protocollo-prima-ora.md
 base/regole-comuni.md

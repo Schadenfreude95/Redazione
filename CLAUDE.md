@@ -38,6 +38,9 @@ Scritto dall'autore in `identita/cliente-ideale.md`: cosa vuole ottenere con Lin
 
 ## Il materiale (leggilo prima di delegare)
 - `identita/bigliettino.md`: **da leggere per primo prima di ogni bozza.** La sintesi operativa approvata dall'autore (ordine = peso). Si cambia solo con il suo sì
+- `identita/esempi-voce.md`: la voce mostrata, tratto per tratto: così sì / così no
+- `identita/errori.md`: registro delle bocciature, a schede, con peso e occorrenze
+- `base/pesi.md`: i quattro pesi delle regole (BLOCCANTE, FORTE, MEDIA, DEBOLE) e i contatori
 - `identita/voce.md`: come scrive l'autore (riferimento completo)
 - `identita/cliente-ideale.md`: chi legge, chi compra, obiettivo
 - `configurazione.md`: uso (personale o team), task su Notion, automazioni
@@ -85,7 +88,7 @@ Scritto dall'autore in `identita/cliente-ideale.md`: cosa vuole ottenere con Lin
 6. **Coda** → `pubblicatore` → `coda/` + task "Da pubblicare" su Notion → `/prima-ora` → l'autore pubblica
 7. **Uscito** → l'autore scrive "pubblicato" → `scripts/segna-pubblicato.mjs` → `pubblicati/` + confronto automatico con la copia congelata (`statistiche/revisioni.csv`) + task Notion "Pubblicato"
 8. **Dopo qualche giorno** → `community` per i commenti, `analista` per i numeri
-9. **Domenica** → `analista` legge confronti, coppie, versioni, messaggi dell'autore, scelte e previsioni; spiega le coppie e aggiorna `regole/playbook.md`. Una proposta viene verificata su tutte le coppie ("coerente con N su M") e **diventa regola solo con il sì dell'umano**. Dopo ogni regola approvata: `/banco`.
+9. **Domenica** → `analista`, come curatore, aggiorna contatori dei pesi, registro errori ed esempi; legge confronti, coppie, versioni, messaggi dell'autore, scelte e previsioni; spiega le coppie e aggiorna `regole/playbook.md`. Una proposta viene verificata su tutte le coppie ("coerente con N su M") e **diventa regola solo con il sì dell'umano**. Dopo ogni regola approvata: `/banco`.
 
 ## Regole che non si toccano
 - **L'ultima parola è sempre dell'umano**: nessuna regola entra nel playbook, nessun post esce, nessun commento parte senza il suo sì.

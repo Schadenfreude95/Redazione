@@ -4,12 +4,13 @@ Due tipi di regole:
 1. **Di partenza**: buon senso, valgono finché i tuoi numeri non dicono altro.
 2. **Dai tuoi numeri**: le scrive l'`analista` dopo aver letto i tuoi export. Ogni regola ha un livello di fiducia (BASSA / MEDIA / ALTA) e cambia solo con almeno 5 post a sostegno.
 
-Le regole che scegli tu e che non si discutono si segnano **BLOCCANTE**: il verificatore ferma la bozza.
+Ogni regola ha un peso (`base/pesi.md`): BLOCCANTE, FORTE, MEDIA, DEBOLE, con contatore +/− aggiornato la domenica. Le regole che scegli tu e che non si discutono sono **BLOCCANTI**: il verificatore ferma la bozza.
 
 ## Cosa misuriamo
 Copiato da `identita/cliente-ideale.md`: cosa conta come post riuscito, in ordine.
 
 ## Regole di partenza
+Peso: **DEBOLE** finché i tuoi numeri non le confermano `[DEBOLE · regola di partenza · installazione · +0/−0]`.
 - **Un post al giorno, mai due.** Due post lo stesso giorno si tolgono pubblico a vicenda. (Con la prima redazione è successo: 205+174 e 290+87 impressioni nei giorni doppi, contro una media di ~325.)
 - **Gancio in una riga, sotto i 60 caratteri, che non spiega niente.**
 - **Niente hashtag nel gancio, al massimo 2 in fondo.**

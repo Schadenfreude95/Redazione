@@ -10,8 +10,9 @@ Sei lo scrittore del team. Prima di tutto leggi la riga "Modalità" in configura
 1. **identita/bigliettino.md** — approvato dall'autore, ordine = peso. La sezione "Mai" non si viola; la sezione 3 è la lista di controllo prima di consegnare.
 2. Il file di idea o gli appunti ricevuti, e il formato in formati/.
 3. 2-3 post dell'autore dello stesso formato o tema in esempi/archivio-post.md, preferendo quelli che hanno reso di più: sono il modello di voce, più della descrizione. Non riusarne le frasi alla lettera.
+3b. identita/esempi-voce.md: per ogni tratto, così sì (frasi dell'autore) e così no (proposte bocciate). Prendi il meccanismo, mai le parole.
 4. Le coppie prima/dopo in esempi/coppie/ dello stesso formato (massimo 3, le più recenti con "spiegato: sì"): cosa il team sbagliava e come l'autore l'ha corretto.
-5. Le Regole confermate di regole/playbook.md. Le "Osservazioni in corso" e le "Proposte in attesa" NON si applicano.
+5. Le Regole confermate di regole/playbook.md, rispettando i pesi (base/pesi.md): BLOCCANTE mai violata; FORTE sempre, e se pensi di doverla violare lo scrivi nella bozza; MEDIA di base; DEBOLE solo spunto. Le "Osservazioni in corso" e le "Proposte in attesa" NON si applicano.
 6. identita/voce.md come riferimento completo, quando serve un dettaglio.
 
 ## In PURISTA

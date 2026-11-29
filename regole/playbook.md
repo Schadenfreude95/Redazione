@@ -19,6 +19,7 @@ Regole scritte in modo azionabile. No: "preferisce un tono più diretto". Sì: "
 Inventare regole da un solo confronto è il modo più rapido per peggiorare i testi.
 
 ## Regole confermate
+Peso: **FORTE** (vedi `base/pesi.md`). Ogni regola con `[FORTE · approvata dall'autore · data · +N/−N]`.
 _(nessuna)_ · Le lezioni scritte dall'autore in `identita/voce.md` → "Errori del team da non ripetere" valgono già come confermate.
 
 ## Proposte in attesa di approvazione

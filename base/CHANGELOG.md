@@ -1,5 +1,10 @@
 # Novità
 
+## 1.4.0 — 29/11/2026
+- **Esempi della voce** (`identita/esempi-voce.md`): ogni tratto mostrato con "così sì" e "così no"
+- **Pesi delle regole** (`base/pesi.md`): BLOCCANTE, FORTE, MEDIA, DEBOLE, con contatori +/− aggiornati dall'analista (ispirato ad ACE, ICLR 2026)
+- **Registro degli errori** (`identita/errori.md`): una scheda per errore, senza doppioni, curata dall'analista
+
 ## 1.3.1 — 29/11/2026
 - **Bigliettino dello scrittore** (`identita/bigliettino.md`): 15-20 punti approvati dall'autore, ordinati per peso, letti per primi a ogni bozza. Lo Starter lo prepara, il verificatore usa la sezione "Mai" come bloccante, l'analista propone le modifiche
 
