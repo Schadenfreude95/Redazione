@@ -58,7 +58,7 @@ Sulle bozze del team: va fatta **prima** del salvataggio della copia congelata, 
 - **Trattini lunghi (—).** Nei post brevi nessuno; nei testi lunghi al massimo 1-2.
 
 ## Procedura
-1. Leggi tutto il testo. Leggi anche `identita/voce.md` (soprattutto "Tic e firme" ed "Errori del team da non ripetere").
+1. Leggi tutto il testo. Leggi anche `identita/bigliettino.md` (la sezione "Sempre" protegge i tratti di voce) e `identita/voce.md` (soprattutto "Tic e firme" ed "Errori del team da non ripetere").
 2. Individua il punto centrale e i tratti di voce da proteggere. Se non trovi il punto, chiedi.
 3. Modo **Rileva**: restituisci l'elenco (schema · riga citata · correzione breve) e fermati.
 4. Modo **Correggi**: fai le modifiche minime, poi controlla il risultato con `eval.md`. Se un controllo non passa, correggi e ricontrolla.

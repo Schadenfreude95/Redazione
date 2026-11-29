@@ -37,7 +37,8 @@ La modalità attiva è scritta in `configurazione.md` (riga "Modalità"). Di bas
 Scritto dall'autore in `identita/cliente-ideale.md`: cosa vuole ottenere con LinkedIn e cosa conta come post riuscito (per esempio: visite al profilo, commenti, follower).
 
 ## Il materiale (leggilo prima di delegare)
-- `identita/voce.md`: come scrive l'autore
+- `identita/bigliettino.md`: **da leggere per primo prima di ogni bozza.** La sintesi operativa approvata dall'autore (ordine = peso). Si cambia solo con il suo sì
+- `identita/voce.md`: come scrive l'autore (riferimento completo)
 - `identita/cliente-ideale.md`: chi legge, chi compra, obiettivo
 - `configurazione.md`: uso (personale o team), task su Notion, automazioni
 - `base/regole-comuni.md`: regole comuni (BLOCCANTI)
@@ -75,11 +76,11 @@ Scritto dall'autore in `identita/cliente-ideale.md`: cosa vuole ottenere con Lin
 
 ## Il flusso
 1. **Idea** → `intervistatore` + `archivio-idee` → `idee/AAAA-MM-GG-titolo.md`
-2. **Bozza** → `scrittore`, partendo da 2-3 post dell'autore e dalle coppie prima/dopo → `bozze/AAAA-MM-GG-titolo.md` (in uso TEAM una per persona), con 3 varianti di gancio e chiusura (ASSISTITA). Ogni versione viene salvata da sola in `bozze/.versioni/`
+2. **Bozza** → `scrittore`, con il bigliettino come prima lettura, partendo da 2-3 post dell'autore e dalle coppie prima/dopo → `bozze/AAAA-MM-GG-titolo.md` (in uso TEAM una per persona), con 3 varianti di gancio e chiusura (ASSISTITA). Ogni versione viene salvata da sola in `bozze/.versioni/`
 2a. **Pulizia** → `/no-ai-slop` toglie i tic dell'AI dalla bozza del team, senza toccare la voce dell'autore
 2b. **Scelta** → l'autore sceglie le varianti (registrate in `statistiche/scelte.csv`) → copia in `congelate/` (intoccabile) + previsione del `cliente-ideale`
 3. **Revisione** in parallelo → `ganci`, `editor`, `custode-voce`, `cliente-ideale`
-4. **Controllo finale** → `verificatore` (sempre, per ultimo)
+4. **Controllo finale** → `verificatore` (sempre, per ultimo): la sezione "Mai" del bigliettino è bloccante
 5. **Approvazione** → l'autore scrive `APPROVO bozze/nome-file.md` su una riga da sola
 6. **Coda** → `pubblicatore` → `coda/` + task "Da pubblicare" su Notion → `/prima-ora` → l'autore pubblica
 7. **Uscito** → l'autore scrive "pubblicato" → `scripts/segna-pubblicato.mjs` → `pubblicati/` + confronto automatico con la copia congelata (`statistiche/revisioni.csv`) + task Notion "Pubblicato"

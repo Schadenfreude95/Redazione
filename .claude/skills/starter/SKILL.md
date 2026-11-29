@@ -54,6 +54,9 @@ Salva i post in `esempi/archivio-post.md` (abbinati ai numeri dell'export) e i c
 ### 7. Voce
 Il caporedattore compila `identita/voce.md` dai post e dai commenti: come apre, come costruisce, tic e firme con le loro regole d'uso, cosa non fa mai, ritmo, temi, voce nei commenti, riferimenti (punto 5 della lista). Mostralo all'autore **sezione per sezione** e correggi con le sue parole. Togli la scritta "DA COMPILARE" solo quando l'autore conferma.
 
+### 7b. Bigliettino
+Dalla voce appena confermata ricava `identita/bigliettino.md`: massimo 15-20 punti in tre sezioni (Mai, Sempre, Prima di consegnare), ordinati per peso. In "Mai" vanno le cose che l'autore detta come non negoziabili. Mostralo e fallo **approvare**: lo scrittore lo legge per primo a ogni bozza. Aggiorna il bigliettino anche dopo il passo 9 (regole) e dopo il post di prova.
+
 ### 8. Cliente ideale e obiettivo
 Compila `identita/cliente-ideale.md` dai dati demografici e dalle risposte al punto 4 della lista. Chiedi in ordine cosa conta come post riuscito (es. visite al profilo, commenti, follower). Se l'autore non vende nei post, aggiungi la regola BLOCCANTE in `regole/regole.md`.
 

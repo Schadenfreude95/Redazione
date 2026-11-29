@@ -1,5 +1,8 @@
 # Novità
 
+## 1.3.1 — 29/11/2026
+- **Bigliettino dello scrittore** (`identita/bigliettino.md`): 15-20 punti approvati dall'autore, ordinati per peso, letti per primi a ogni bozza. Lo Starter lo prepara, il verificatore usa la sezione "Mai" come bloccante, l'analista propone le modifiche
+
 ## 1.3.0 — 29/11/2026
 - Skill `/no-ai-slop`, adattata in italiano da [no-ai-slop](https://github.com/petergyang/no-ai-slop) di Peter Yang (MIT): toglie i tic dell'AI senza appiattire la voce, oppure li elenca. Lo scrittore la usa prima di consegnare, il verificatore la usa per segnalare. La voce dell'autore vince sempre
 
