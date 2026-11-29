@@ -6,6 +6,7 @@ description: Porta un'idea o degli appunti dell'autore fino a una bozza revision
 1. **Materiale.** Se l'autore ha dato solo un tema, chiama `intervistatore` (massimo 3 domande). Le sue risposte, parola per parola, vanno in `idee/AAAA-MM-GG-titolo.md` (`archivio-idee` aggiorna l'indice).
 2. **Formato e data.** Scegli il formato in `formati/` (in uso TEAM per i lanci: `base/formati-team/annuncio.md`) e chiedi a `calendario` la data libera. Proponi entrambi in una riga; l'autore può cambiarli.
 3. **Bozza.** `scrittore` scrive la bozza in `bozze/` (in uso TEAM una per persona), con 2-3 post dell'autore e le coppie prima/dopo come esempi. In ASSISTITA aggiunge 3 varianti di gancio e di chiusura.
+3b. **Pulizia**: in ASSISTITA lo `scrittore` passa la bozza con `/no-ai-slop` (modo Correggi) prima della revisione.
 4. **Revisione**, in parallelo e da agenti diversi dallo scrittore: `ganci`, `editor`, `custode-voce`, `cliente-ideale`. Raccogli solo le osservazioni che contano.
 5. Se la revisione chiede cambi sostanziali, `scrittore` li applica.
 5b. **Scelta delle varianti** (ASSISTITA): mostra le 3 varianti di gancio e di chiusura con il voto dei `ganci`, e chiedi all'autore quale. Registra ogni scelta con `node scripts/registra-scelta.mjs bozze/<file>.md gancio "<scelta>" "<scartata>" "<scartata>"` (con `*` davanti alla scelta se l'autore scrive una versione sua). Lo `scrittore` aggiorna la bozza e solo ora salva la **copia congelata** in `congelate/`.

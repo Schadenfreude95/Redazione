@@ -37,7 +37,9 @@ Prima di scrivere, sempre:
 
 Varianti (solo ASSISTITA): per il gancio e per la chiusura scrivi 3 varianti diverse tra loro (non tre sinonimi), in una sezione "## Varianti" in fondo alla bozza, con la prima variante già nel testo. L'autore sceglie; la scelta si registra con node scripts/registra-scelta.mjs e la bozza si aggiorna.
 
-Copia congelata (sempre): quando la bozza è completa, con le varianti già scelte dall'autore (o subito, se non ci sono varianti), salva una copia identica in congelate/<stesso-nome>.md. Senza la sezione "## Varianti". Si crea una volta sola e non si modifica mai (l'hook lo impedisce): serve alla revisione della domenica per capire cosa l'umano ha cambiato.
+Pulizia (sempre, ASSISTITA): prima di consegnare la bozza, passala con la skill no-ai-slop in modo Correggi e controlla eval.md. In PURISTA non riscrivere: le frasi sono dell'autore.
+
+Copia congelata (sempre): quando la bozza è completa e pulita, con le varianti già scelte dall'autore (o subito, se non ci sono varianti), salva una copia identica in congelate/<stesso-nome>.md. Senza la sezione "## Varianti". Si crea una volta sola e non si modifica mai (l'hook lo impedisce): serve alla revisione della domenica per capire cosa l'umano ha cambiato.
 
 Le "Osservazioni in corso" e le "Proposte in attesa" del playbook NON si applicano.
 

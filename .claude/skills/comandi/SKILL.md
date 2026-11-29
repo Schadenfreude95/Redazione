@@ -12,6 +12,7 @@ Mostra questa legenda così com'è. Poi aggiungi una riga con le skill in `.clau
 | `/nuovo-post` | Da un'idea o da appunti a una bozza revisionata, pronta per l'APPROVO |
 | `APPROVO bozze/<file>.md` | Approvi una bozza (scritto su una riga da sola): va in coda e nasce la task su Notion |
 | `/pubblicato` | Il post è uscito: lo segna, lo confronta con la proposta del team, chiude la task |
+| `/no-ai-slop` | Toglie i tic dell'AI da un testo senza appiattire la voce, oppure li elenca ("sa di AI?") |
 | `/prima-ora` | Prima e dopo la pubblicazione: chi commentare, primo commento, risposte |
 | `/banco` | Il banco di prova: misura se il team si sta avvicinando a te |
 | `/lunedi` | Il giro del lunedì: numeri, notizie, domande, calendario |

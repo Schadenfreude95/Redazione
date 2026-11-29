@@ -22,6 +22,9 @@
 .claude/skills/comandi/SKILL.md
 .claude/skills/domenica/SKILL.md
 .claude/skills/lunedi/SKILL.md
+.claude/skills/no-ai-slop/LICENSE-originale.txt
+.claude/skills/no-ai-slop/SKILL.md
+.claude/skills/no-ai-slop/eval.md
 .claude/skills/nuovo-post/SKILL.md
 .claude/skills/prima-ora/SKILL.md
 .claude/skills/proposte/SKILL.md

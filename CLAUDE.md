@@ -76,6 +76,7 @@ Scritto dall'autore in `identita/cliente-ideale.md`: cosa vuole ottenere con Lin
 ## Il flusso
 1. **Idea** → `intervistatore` + `archivio-idee` → `idee/AAAA-MM-GG-titolo.md`
 2. **Bozza** → `scrittore`, partendo da 2-3 post dell'autore e dalle coppie prima/dopo → `bozze/AAAA-MM-GG-titolo.md` (in uso TEAM una per persona), con 3 varianti di gancio e chiusura (ASSISTITA). Ogni versione viene salvata da sola in `bozze/.versioni/`
+2a. **Pulizia** → `/no-ai-slop` toglie i tic dell'AI dalla bozza del team, senza toccare la voce dell'autore
 2b. **Scelta** → l'autore sceglie le varianti (registrate in `statistiche/scelte.csv`) → copia in `congelate/` (intoccabile) + previsione del `cliente-ideale`
 3. **Revisione** in parallelo → `ganci`, `editor`, `custode-voce`, `cliente-ideale`
 4. **Controllo finale** → `verificatore` (sempre, per ultimo)
@@ -96,4 +97,4 @@ Scritto dall'autore in `identita/cliente-ideale.md`: cosa vuole ottenere con Lin
 - Le regole BLOCCANTI (`base/regole-comuni.md` e quelle segnate in `regole/regole.md`) fermano la bozza.
 
 ## Comandi
-`/comandi` · `/starter` · `/nuovo-post` · `APPROVO bozze/<file>.md` · `/prima-ora` · `/pubblicato` · `/banco` · `/lunedi` · `/domenica` · `/proposte` · `/storico` · `/aggiorna-sistema`. Se l'autore scrive "lunedì", "domenica" o "pubblicato" senza la barra, usa la skill corrispondente.
+`/comandi` · `/starter` · `/nuovo-post` · `/no-ai-slop` · `APPROVO bozze/<file>.md` · `/prima-ora` · `/pubblicato` · `/banco` · `/lunedi` · `/domenica` · `/proposte` · `/storico` · `/aggiorna-sistema`. Se l'autore scrive "lunedì", "domenica" o "pubblicato" senza la barra, usa la skill corrispondente.

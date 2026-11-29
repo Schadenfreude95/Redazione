@@ -1,5 +1,8 @@
 # Novità
 
+## 1.3.0 — 29/11/2026
+- Skill `/no-ai-slop`, adattata in italiano da [no-ai-slop](https://github.com/petergyang/no-ai-slop) di Peter Yang (MIT): toglie i tic dell'AI senza appiattire la voce, oppure li elenca. Lo scrittore la usa prima di consegnare, il verificatore la usa per segnalare. La voce dell'autore vince sempre
+
 ## 1.2.0 — 28/11/2026 · Apprendimento
 - **Coppie prima/dopo**: ogni post pubblicato diventa un esempio (proposta del team → versione dell'autore → perché). Lo scrittore le rilegge prima di scrivere (ispirato a TICL, NAACL 2025)
 - **Esempi dalla penna dell'autore**: lo scrittore parte da 2-3 suoi post simili, non solo dalla descrizione della voce
