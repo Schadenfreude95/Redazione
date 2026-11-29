@@ -17,7 +17,7 @@ Funziona per **uso personale** o per **un team** che pubblica con la stessa voce
 
 → **Parti da [INIZIA-QUI.md](INIZIA-QUI.md)**: apri la cartella con Claude Code e scrivi `/starter`.
 
-Comandi: `/starter` · `/nuovo-post` · `/no-ai-slop` · `APPROVO` · `/prima-ora` · `/pubblicato` · `/banco` · `/lunedi` · `/domenica` · `/proposte` · `/storico` · `/aggiorna-sistema` · `/comandi`
+Comandi: `/starter` · `/idee` · `/nuovo-post` · `/no-ai-slop` · `APPROVO` · `/prima-ora` · `/pubblicato` · `/banco` · `/lunedi` · `/domenica` · `/proposte` · `/storico` · `/aggiorna-sistema` · `/comandi`
 
 ## La redazione
 | Reparto | Chi |
@@ -58,6 +58,6 @@ configurazione.md         uso personale o team, task su Notion
 ## Requisiti
 Claude Code e Node.js. Nessuna API di LinkedIn: i numeri arrivano dall'export che fai dal tuo profilo.
 
-Include una versione italiana adattata di [no-ai-slop](https://github.com/petergyang/no-ai-slop) di Peter Yang (licenza MIT).
+Include versioni italiane adattate di [no-ai-slop](https://github.com/petergyang/no-ai-slop) di Peter Yang, [creative-ideation](https://github.com/NousResearch/hermes-agent) di NousResearch e [brainstorming](https://github.com/jwynia/agent-skills) di jwynia (tutte con licenza MIT), più idee da creative-thinking-for-research di Orchestra Research.
 
 Creata da Shasa Damiano Bettini. Prendila, cambiala, migliorala.

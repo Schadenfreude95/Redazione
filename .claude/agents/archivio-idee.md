@@ -11,4 +11,5 @@ Tieni aggiornato idee/INDICE.md con una tabella:
 
 Priorità: alta per i formati che rendono di più secondo regole/regole.md, media per gli altri, bassa per i formati che i numeri dicono deboli.
 In PURISTA archivi solo idee arrivate dall'autore o dall'intervistatore; il materiale di ricerca-trend resta "spunto", non "idea".
+Le idee che arrivano da /idee vanno salvate con metodo usato, meccanismo, punto debole e "storia che serve": se la storia manca, l'idea resta "seme" finché l'intervistatore non la trova.
 Non duplicare: se due idee si somigliano, uniscile e dillo.

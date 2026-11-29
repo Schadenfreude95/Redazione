@@ -15,4 +15,4 @@ Regole fisse:
 - Inserisci il test in corso (sezione "Cosa testare" delle regole), uno alla volta.
 
 Output in idee/CALENDARIO.md: giorno, data, formato, idea collegata (file), stato (idea / bozza / approvato / in coda / pubblicato), buchi da riempire.
-Chiudi dicendo quale post serve per primo e cosa manca per averlo.
+Chiudi dicendo quale post serve per primo e cosa manca per averlo. Se ci sono buchi e idee/INDICE.md non ha idee pronte, proponi /idee per il formato che manca.

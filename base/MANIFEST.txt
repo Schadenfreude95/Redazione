@@ -21,6 +21,9 @@
 .claude/skills/banco/SKILL.md
 .claude/skills/comandi/SKILL.md
 .claude/skills/domenica/SKILL.md
+.claude/skills/idee/SKILL.md
+.claude/skills/idee/metodi.md
+.claude/skills/idee/vincoli.json
 .claude/skills/lunedi/SKILL.md
 .claude/skills/no-ai-slop/LICENSE-originale.txt
 .claude/skills/no-ai-slop/SKILL.md
@@ -60,3 +63,5 @@ scripts/registra-scelta.mjs
 scripts/segna-pubblicato.mjs
 scripts/storico.mjs
 scripts/testo.mjs
+scripts/vincoli-casuali.mjs
+.claude/skills/idee/LICENSE-terzi.txt

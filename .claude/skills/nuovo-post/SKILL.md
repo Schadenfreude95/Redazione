@@ -3,6 +3,7 @@ name: nuovo-post
 description: Porta un'idea o degli appunti dell'autore fino a una bozza revisionata pronta per l'APPROVO - intervista se serve, scrittura, copia congelata, revisione da agenti diversi e controllo finale. Usala quando l'utente scrive /nuovo-post, incolla appunti o una storia, o chiede di scrivere un post.
 ---
 
+0. **Niente idea?** Se l'autore ha solo un tema vago o dice di essere bloccato, prima `/idee`, poi si torna qui con l'idea scelta.
 1. **Materiale.** Se l'autore ha dato solo un tema, chiama `intervistatore` (massimo 3 domande). Le sue risposte, parola per parola, vanno in `idee/AAAA-MM-GG-titolo.md` (`archivio-idee` aggiorna l'indice).
 2. **Formato e data.** Scegli il formato in `formati/` (in uso TEAM per i lanci: `base/formati-team/annuncio.md`) e chiedi a `calendario` la data libera. Proponi entrambi in una riga; l'autore può cambiarli.
 3. **Bozza.** `scrittore` legge per primo `identita/bigliettino.md`, poi scrive la bozza in `bozze/` (in uso TEAM una per persona), con 2-3 post dell'autore e le coppie prima/dopo come esempi. In ASSISTITA aggiunge 3 varianti di gancio e di chiusura.

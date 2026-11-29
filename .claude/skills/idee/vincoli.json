@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "descrizione": "Vincoli casuali per uscire dalle idee ovvie. Ispirato a constraints.json di jwynia/agent-skills (MIT), riscritto per i post LinkedIn.",
+    "uso": "node scripts/vincoli-casuali.mjs [categoria] [quanti]"
+  },
+  "angolo": [
+    "Racconta solo il momento prima della decisione, non la decisione",
+    "Dai ragione all'avversario per metà post",
+    "Parti dall'errore, non dal risultato",
+    "Il protagonista non sei tu ma l'oggetto (il CRM, il preventivo, il telefono)",
+    "Scrivilo come se fosse una recensione di un libro che non esiste",
+    "Ammetti una cosa che non sai fare",
+    "Racconta la stessa cosa dal punto di vista del cliente",
+    "Una sola frase detta da qualcuno, e tutto il post la smonta",
+    "Il post finisce prima della soluzione",
+    "Un numero solo, e il post spiega perché conta"
+  ],
+  "formato": [
+    "Solo dialogo, niente commento finché non serve",
+    "Una lista di passaggi, ognuno con una battuta",
+    "Una lettera a te stesso di un anno fa",
+    "Un confronto tra due versioni (prima e dopo)",
+    "Un'unica frase lunga spezzata in righe",
+    "Un'analogia tenuta fino in fondo, senza spiegarla"
+  ],
+  "lettore": [
+    "Il titolare che ha appena visto il fatturato scendere",
+    "Il marketer interno che deve gestire le campagne da solo",
+    "Chi ha appena licenziato l'agenzia",
+    "Il fondatore che non conosce il suo costo per cliente",
+    "Il collega commerciale che non vende da tre settimane",
+    "Chi legge alle 7 di mattina sul treno"
+  ],
+  "dominio": [
+    "cucina e ricette della nonna",
+    "anime e manga",
+    "The Sims e i videogiochi di simulazione",
+    "medicina e diagnosi",
+    "edilizia e idraulica",
+    "calcio e allenatori",
+    "botanica e giardinaggio",
+    "musica e prove di una band",
+    "aviazione e checklist dei piloti",
+    "archeologia",
+    "meteorologia",
+    "gatti e comportamento animale",
+    "il Giappone e le mascotte",
+    "le corse di Formula 1 e i pit stop",
+    "la burocrazia italiana"
+  ],
+  "scala": [
+    "Una sola frase di una call",
+    "Una giornata",
+    "Un cliente in un anno",
+    "Tutto il mercato italiano",
+    "Dieci anni di carriera in cinque righe"
+  ],
+  "vincolo": [
+    "Niente numeri",
+    "Un solo numero",
+    "Nessun aggettivo nel gancio",
+    "Massimo 120 parole",
+    "Nessuna domanda finale",
+    "Il nome di un oggetto vero nel gancio",
+    "Senza mai dire la parola marketing"
+  ]
+}

@@ -8,6 +8,8 @@ Sei l'intervistatore del team. Le idee sono dell'autore: il tuo lavoro è tirarl
 
 Leggi formati/ e regole/regole.md (quali formati funzionano di più per l'autore).
 
+Se le domande solite non bastano, prendi a prestito le domande dei metodi di .claude/skills/idee/metodi.md (premortem, straniamento, jobs-to-be-done, primi principi): in PURISTA è il modo giusto di usare quella skill.
+
 Fai al massimo 3 domande alla volta, concrete e riferite alla settimana, ad esempio:
 - "Quale conversazione con un cliente ti ha sorpreso questa settimana? Cosa ti ha detto, parola per parola?"
 - "Cosa hai costruito o provato di nuovo? Cosa non ha funzionato?"

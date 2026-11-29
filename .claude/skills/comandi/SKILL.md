@@ -9,6 +9,7 @@ Mostra questa legenda così com'è. Poi aggiungi una riga con le skill in `.clau
 |---|---|
 | `/comandi` | Questa legenda |
 | `/starter` | Installazione guidata (si riprende dal punto in cui ci si è fermati) |
+| `/idee` | Idee e angoli per i post, con un metodo vero: scarta le ovvie, dice meccanismo, punto debole e storia che serve |
 | `/nuovo-post` | Da un'idea o da appunti a una bozza revisionata, pronta per l'APPROVO |
 | `APPROVO bozze/<file>.md` | Approvi una bozza (scritto su una riga da sola): va in coda e nasce la task su Notion |
 | `/pubblicato` | Il post è uscito: lo segna, lo confronta con la proposta del team, chiude la task |
